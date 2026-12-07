@@ -1,0 +1,153 @@
+{
+  "settings": {
+    "name": "华南经济地理与国土空间治理思想汇",
+    "english": "South China Forum for Economic Geography and Territorial Spatial Governance",
+    "slogan": "立足华南 · 探索地域 · 服务发展",
+    "logo": "assets/logo.svg",
+    "qr": "",
+    "email": "",
+    "phone": "",
+    "address": "",
+    "postcode": "",
+    "footer": "华南经济地理与国土空间治理思想汇"
+  },
+  "about": {
+    "intro": "华南经济地理与国土空间治理思想汇是面向经济地理与国土空间治理的学术交流平台。本网站汇集团队研究、学术交流、人才培养与科研成果，促进开放的学术讨论和知识共享。",
+    "directions": "经济地理与区域发展\n国土空间治理与可持续发展\n城乡融合与乡村振兴\n数字化转型与地域系统",
+    "mission": "立足华南，面向区域发展与空间治理中的现实问题，推动学术交流、协同研究与人才培养。",
+    "image": ""
+  },
+  "slides": [
+    {
+      "id": "cover-1",
+      "title": "华南经济地理与国土空间治理思想汇",
+      "subtitle": "经济地理 · 国土空间 · 地域治理",
+      "image": "assets/cover.svg",
+      "link": "#about"
+    }
+  ],
+  "news": [
+    {
+      "id": "news-1",
+      "title": "团队主页建设与学术交流平台介绍（示例）",
+      "date": "",
+      "summary": "此为内容展示示例，可在管理后台替换为正式新闻。",
+      "body": "在管理后台新增或编辑新闻，上传活动照片，并选择是否加入首页轮播。",
+      "image": "",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "news-2",
+      "title": "团队学术研讨与交流活动（示例）",
+      "date": "",
+      "summary": "待补充正式活动信息。",
+      "body": "待补充。",
+      "image": "",
+      "link": "",
+      "featured": false
+    },
+    {
+      "id": "news-3",
+      "title": "区域发展与空间治理研究动态（示例）",
+      "date": "",
+      "summary": "待补充正式研究动态。",
+      "body": "待补充。",
+      "image": "",
+      "link": "",
+      "featured": false
+    }
+  ],
+  "academic": [
+    {
+      "id": "academic-1",
+      "title": "学术讲座与前沿研究分享（示例）",
+      "date": "",
+      "summary": "待发布正式讲座信息。",
+      "body": "可填写讲座主题、报告人、时间、地点和报名方式。",
+      "image": "",
+      "link": ""
+    },
+    {
+      "id": "academic-2",
+      "title": "学术会议及征稿信息（示例）",
+      "date": "",
+      "summary": "待补充。",
+      "body": "待补充。",
+      "image": "",
+      "link": ""
+    },
+    {
+      "id": "academic-3",
+      "title": "经济地理与空间治理学术资源（示例）",
+      "date": "",
+      "summary": "待补充。",
+      "body": "待补充。",
+      "image": "",
+      "link": ""
+    }
+  ],
+  "members": [
+    {
+      "id": "member-1",
+      "name": "团队负责人（待填写）",
+      "group": "团队负责人",
+      "role": "职称 / 职务",
+      "photo": "",
+      "research": "研究方向待补充",
+      "email": "",
+      "bio": "个人简介待补充。",
+      "achievements": "",
+      "link": ""
+    },
+    {
+      "id": "member-2",
+      "name": "核心成员（待填写）",
+      "group": "核心成员",
+      "role": "职称 / 职务",
+      "photo": "",
+      "research": "研究方向待补充",
+      "email": "",
+      "bio": "个人简介待补充。",
+      "achievements": "",
+      "link": ""
+    },
+    {
+      "id": "member-3",
+      "name": "研究生（待填写）",
+      "group": "在读研究生",
+      "role": "年级 / 专业",
+      "photo": "",
+      "research": "研究方向待补充",
+      "email": "",
+      "bio": "个人简介待补充。",
+      "achievements": "",
+      "link": ""
+    }
+  ],
+  "results": [
+    {
+      "id": "result-1",
+      "title": "学术论文与科研成果（示例）",
+      "type": "学术论文",
+      "date": "",
+      "authors": "",
+      "source": "",
+      "summary": "待补充正式成果。",
+      "body": "可填写作者、期刊、年份、DOI 等。",
+      "link": ""
+    }
+  ],
+  "alumni": [
+    {
+      "id": "alumni-1",
+      "name": "毕业成员（待填写）",
+      "group": "毕业研究生",
+      "year": "",
+      "role": "毕业去向待补充",
+      "photo": "",
+      "bio": "个人简介待补充。",
+      "link": ""
+    }
+  ]
+}
